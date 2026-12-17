@@ -1,0 +1,133 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Example Responsive Email</title>
+
+  <!-- Some clients support styles in head (mobile media queries); still rely on inline styles for safety -->
+  <style>
+    /* Mobile stacking: works in many mobile clients (Gmail app, Apple Mail) */
+    @media only screen and (max-width:480px) {
+      .container { width:100% !important; max-width:100% !important; }
+      .stack { display:block !important; width:100% !important; max-width:100% !important; }
+      .stack-column { display:block !important; width:100% !important; max-width:100% !important; }
+      .center-on-mobile { text-align:center !important; }
+      .hide-mobile { display:none !important; max-height:0px; overflow:hidden; }
+      .fluid-img { width:100% !important; height:auto !important; }
+      .pad--mobile { padding-left:16px !important; padding-right:16px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0; padding:0; background-color:#f3f4f6;">
+  <!-- Outer wrapper (100% width) -->
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#f3f4f6;">
+    <tr>
+      <td align="center">
+
+        <!-- Main container (centered, 600px max) -->
+        <table role="presentation" class="container" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px; max-width:600px; margin:0 auto; background-color:#ffffff; font-family: Arial, Helvetica, sans-serif; color:#222222;">
+          
+          <!-- Header -->
+          <tr>
+            <td style="padding:20px; text-align:left; border-bottom:1px solid #e5e7eb;">
+              <img src="image/logo.png" alt="Company logo" width="150" style="display:block; border:0; outline:none; text-decoration:none;" />
+            </td>
+          </tr>
+
+          <!-- Hero image -->
+          <tr>
+            <td style="padding:0; text-align:center;">
+              <img class="fluid-img" src="image/banner.PNG" alt="Hero" width="600" style="display:block; border:0; outline:none; text-decoration:none; width:100%; max-width:600px; height:auto;" />
+            </td>
+          </tr>
+
+          <!-- Intro / single-column content -->
+          <tr>
+            <td style="padding:24px 32px 16px 32px;">
+              <h1 style="margin:0 0 12px 0; font-size:22px; line-height:28px; font-weight:700;">Welcome to our newsletter</h1>
+              <p style="margin:0 0 16px 0; font-size:15px; line-height:22px; color:#555555;">
+                Here's a short intro paragraph. Keep sentences short and scannable. Use <strong>clear CTAs</strong> and accessible link text.
+              </p>
+
+              <!-- Bulletproof button (table-based) -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-top:16px;">
+                <tr>
+                  <td align="center" bgcolor="#2563eb" style="border-radius:6px;">
+                    <a href="https://www.google.com/" style="display:inline-block; padding:12px 22px; font-size:15px; color:#ffffff; text-decoration:none; font-weight:600; border-radius:6px;">
+                      Visit Our Site
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Two-column section (stacks on mobile) -->
+          <tr>
+            <td style="padding:0 16px 24px 16px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <!-- Column 1 -->
+                  <td class="stack stack-column" width="50%" style="padding:12px; vertical-align:top;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                      <tr>
+                        <td style="padding-bottom:8px;">
+                          <img src="image/image_1.png" alt="Feature 1" width="320" style="display:block; width:100%; max-width:320px; height:auto; border:0;" />
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <h3 style="margin:0 0 6px 0; font-size:16px;">Feature One</h3>
+                          <p style="margin:0; font-size:14px; color:#666666; line-height:20px;">Short supporting text describing feature one.</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  <!-- Column 2 -->
+                  <td class="stack stack-column" width="50%" style="padding:12px; vertical-align:top;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                      <tr>
+                        <td style="padding-bottom:8px;">
+                          <img src="image/image_1.png" alt="Feature 2" width="320" style="display:block; width:100%; max-width:320px; height:auto; border:0;" />
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <h3 style="margin:0 0 6px 0; font-size:16px;">Feature Two</h3>
+                          <p style="margin:0; font-size:14px; color:#666666; line-height:20px;">Short supporting text describing feature two.</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="padding:20px; border-top:1px solid #e5e7eb; font-size:12px; color:#888888; text-align:left;">
+              <p style="margin:0 0 8px 0;">Company Name · 123 Street Rd · City, State</p>
+              <p style="margin:0 0 8px 0;">
+                <a href="#" style="color:#2563eb; text-decoration:none;">Manage preferences</a> &nbsp; | &nbsp;
+                <a href="#" style="color:#2563eb; text-decoration:none;">Unsubscribe</a>
+              </p>
+              <p style="margin:0;">© 2025 Company. All rights reserved.</p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- end main container -->
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
+
+
+
+
